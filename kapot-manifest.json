@@ -1,0 +1,28 @@
+{
+  "capsule": "KAPOT MABUS — Sunlit City film capsule",
+  "file": "/kapsula/mabus-kapot.mp4",
+  "built": "2026-12-24",
+  "sha256": "284f290141779329ef80e2cf42bdc29befedff922bb5d483b746b3b7f5ea506c",
+  "bytes": 95617352,
+  "bpm": 70,
+  "fragments": 144,
+  "chapters": 11,
+  "layers": {
+    "1_comment": "␣,",
+    "2_mov_text": "language=und, disposition=off, старт каждого фрагмента в gap=beat+0.35*period",
+    "3_tail": "MAGIC KAPOT\\0MABUS\\0 + u64be(len) + sha256(text) + text"
+  },
+  "text_file": "MABUS_BOLSHOY_RASSKAZ-EN.md",
+  "text_sha256": "942b697c22d2df240d997d0dd387224ac5a05391d4375a14a84a9e7685d7cbad",
+  "genesis": "e81777ff2660489b96b29ee081cf942e217a89f54b2e1395e10d42f12ac20f64",
+  "relic_check": "GET https://angamua.ru/ra.php?api=relic — genesisHash должен совпасть",
+  "note": "Речи нет. Визуального текста нет. Читает только машина.",
+  "loop": {
+    "video_s": 142.125,
+    "audio_s": 142.285,
+    "beats": 166,
+    "seam": "чёрное моргание на стыке",
+    "bpm": 70,
+    "law": "аудио-длительность =166×60/70 — на петле следующий удар совпадает с первым"
+  }
+}
